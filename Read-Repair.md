@@ -34,6 +34,10 @@ Finally, Basho notes that read repair may be forced by increasing the n_val,
 together with an increasing R value, may cause the failed read operations.
 [https://docs.basho.com/riak/1.3.1/references/appendices/concepts/Replication]
 
+Active Anti-Entropy
+===================
+TODO
+
 Test Methodology
 ================
 
