@@ -1,6 +1,3 @@
-Read Repair Notes
-=================
-
 DalmatinerDB makes use of read repair to ensure eventual consistency.  A client
 performs a read from several nodes in parallel; and any stale values are
 detected and replaced by a newer value on those replicas.
