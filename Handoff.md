@@ -26,7 +26,7 @@ The ETS cache and Metric IO worker are examined, to determine if any data is to 
 The VNode is passed a [visit_fun/3](https://speakerdeck.com/mrallen1/building-distributed-applications-with-riak-core) and an opaque accumulator (used to keep track of the sockets and perform sync commands). The Metric VNode delegates the work to its Metric IO worker use this `visit_fun` to serialise and transfer data.  
 The Metric IO worker uses the metric store (MStore) to get the data for the partition.  This data is aggregated into chunks.  Each chunk has the following structure: `{{Bucket, Metric}, [{Time, Value}]}`.
 A chunk is marked as ready for transfer and passed to the `visit_fun` if one of the conditions are met:
-* We have reached the handoff_chunk size limit (default is 10Mb)
+* We have reached the handoff_chunk size limit (default is 10Kb)
 * We have consumed all the metric values for a particular metric and are on to the next metric
 * We have reached the end of the data for this partition.
 
