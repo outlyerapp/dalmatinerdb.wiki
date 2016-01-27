@@ -1,5 +1,3 @@
-# Listing metrics
-
 A command to list metrics is handled by the metric_coverage FSM.  
 This FSM uses a coverage plan to distribute a command across a set of VNodes and combine the results.  The results are merged into a btrie structure (to eliminate duplicates), which has performance comparable to ETS tables. 
 A dalmatinerdb coverage plan is created based on the number of partitions as well as N and R values.  The query will proceed even if a fully covering set is not possible, in the case that some vnodes are not available due to handoffs or ring resizing.  The timeout of the operation is set to 5s, and often occurs when the cluster nodes have just come online.
