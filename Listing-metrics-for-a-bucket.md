@@ -12,7 +12,7 @@ Each metric vnode is responsible for handling the coverage command in its handle
 The assumption is that a Vnode is available to service both write and read commands in a reasonable amount of time, even under heavy write loads.  Typically, any blocking operation is captured in a closure which is asynchronously executed by a pooled async worker.  Should contention occur on the pool workers, increasing the size may yield better throughput.  Also, increasing the number of workers may allow for better CPU utilisation, with the exception of the case where context switching overhead is introduced.  However, this did not yield any perceived performance improvement when examining the p99 on the mput metric, or the p99 on the list_metrics metric statistic.
 
 ### Consistency parameters
-Under high N values, the time taken to service the list operations seemed to increase.  This is due to the coverage plan involving possibly remote nodes, and the associated costs in coordinating this operation.  
+Under high N and R values, the time taken to service the list operations seemed to increase.  This is due to the coverage plan involving possibly remote nodes, and the associated costs in coordinating this operation.  
 
 ### Profiling operations
 The metric store itself is relatively performant, and did not indicate bottlenecks. 
