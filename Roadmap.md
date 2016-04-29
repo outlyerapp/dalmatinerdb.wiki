@@ -5,7 +5,7 @@ An unsorted list of feature requests.
 | Metric dimensions | Requested by developers and for container monitoring |
 | Continuous queries | For long running dashboard connections |
 | Queries that support multiple series | button.clicks from app_stats / visitors.count from web_stats * 100 |
-| Function: .outliars() | Return anomalies within a range for alerting |
+| Function: outliars() | Return anomalies within a range for alerting |
 | Function: non_negative_derivative() or abs() | To plot rates without odd negative values when counters reset |
 | Function: bottom() and top() | For use on widgets (and to speed up top10 widget) |
 | Function: predict_linear() | Return the projected future of a series and predict disk usage |
