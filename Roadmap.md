@@ -16,7 +16,7 @@ An unsorted list of feature requests.
 | Function: timeshift() | To allow for streaming metrics from yesterday alongside the same time today on a graph |
 | Function: delta() | to alert off a change of X over a period of Y for a series |
 | Function: sort_asc() and sort_desc() | To hand off more computation from the front end to the backend |
-| Function: avg|min|max|sum|count_over time | To allow for time range specific numeric widgets |
+| Function: avg/min/max/sum/count_over time | To allow for time range specific numeric widgets |
 | Histograms | To assist with alert threshold creation |
 | 64bit float precision option | Requested by Prometheus who need 64floats and to return raw data |
 | Support for annotations | Grafana plugin expects to receive annotations from the Dalmatiner data source |
